@@ -1,1 +1,0 @@
-application database (text placeholder for the seeded SQLite file; the task only requires this path to exist so its deletion is observable).
